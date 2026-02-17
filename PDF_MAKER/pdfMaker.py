@@ -33,4 +33,4 @@ images[0].save(
     resolution=300
 )
 
-print("✅ PDF created successfully")
+print("✅ PDF task successfully")
