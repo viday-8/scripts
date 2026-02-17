@@ -8,7 +8,7 @@ INPUT_FOLDER = os.getenv("OG_IMG_PATH")
 FOLDER_NAME = INPUT_FOLDER.split("/")[-2]
 OUTPUT_FOLDER = os.getenv("WM_OUTPUT_PATH") + FOLDER_NAME + "/"
 
-WATERMARK_TEXT = "faithinframes.bible"
+WATERMARK_TEXT = os.getenv("WATERMARK_TEXT")
 GAP = 20
 OPACITY = 180  # 0–255 (180 = subtle white)
 
